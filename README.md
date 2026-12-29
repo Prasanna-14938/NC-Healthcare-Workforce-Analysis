@@ -108,6 +108,30 @@ nurse availability across counties.
 
 
 
+\## Project Screenshots
+
+
+
+\### Healthcare Workforce Dashboard
+
+!\[Healthcare Workforce Dashboard](screenshots/workforce\_dashboard.png)
+
+
+
+\### Geographic Workforce Explorer
+
+!\[Geographic Workforce Explorer](screenshots/county\_workforce\_map.png)
+
+
+
+\### Interactive Web Application
+
+!\[Interactive Web Application](screenshots/web\_application.png)
+
+
+
+
+
 \## Interactive Web Application
 
 
