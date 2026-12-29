@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NC Healthcare Workforce Explorer</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>NC Healthcare Workforce Explorer</h1>
+
+    <p>Explore registered nurse availability across North Carolina.</p>
+
+    <form id="searchForm">
+
+        <label for="county">Select County:</label>
+        <select id="county"></select>
+
+        <label for="year">Select Year:</label>
+        <select id="year"></select>
+
+        <button type="submit">View Data</button>
+
+    </form>
+
+    <section class="results">
+
+    <h2 id="resultsTitle">Workforce Results</h2>
+
+    <p>Registered nurses per 10,000 residents:
+        <strong id="rate">--</strong>
+    </p>
+
+    <p>Average county rate:
+        <strong id="average">--</strong>
+    </p>
+
+    <p>Difference from average:
+        <strong id="difference">--</strong>
+    </p>
+
+    <p>Status:
+        <strong id="status">--</strong>
+    </p>
+    </section>
+
+    <p id="message" role="status"></p>
+
+    <p class="note">
+    Data source:
+    <a href="https://nchealthworkforce.unc.edu/interactive/supply/">
+        NC Health Professional Supply Data
+    </a>
+    </p>
+
+    <p class="note">
+        The benchmark is the unweighted average of county nurse
+    rates for the selected year, not an official shortage threshold.
+    </p>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
